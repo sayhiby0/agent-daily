@@ -4,6 +4,29 @@
   "lastSuccessfulCollectionAt": "2026-11-29T07:15:36+00:00",
   "items": [
     {
+      "id": "29db5d7a16bcf70abec9",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "新增「发现」入口插件引导气泡，「+」菜单以更新标识提示插件能力",
+        "优化命令执行授权，选择「单次允许」后不再重复弹出相同确认",
+        "优化 Windows 安装完成页，不再展示开机自启动选项，首次启动仍默认开启"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.12.1",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-11-28T15:10:51.000Z",
+      "firstSeenAt": "2026-11-29T08:21:37+00:00",
+      "updatedAt": "2026-11-29T08:21:37+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "09ad3590d488591c851e2f40732d5e8b2e928e6dd6188d1f7927170f8597938a",
+      "pending": false
+    },
+    {
       "id": "1ed3a16df6e597716ea9",
       "productId": "qwenwork",
       "categories": [
@@ -57,6 +80,29 @@
         "timezone": null
       },
       "contentHash": "3352843a223364f1a32ef51742da197db6c10045680beb702d9ec6b2dfb04bcf"
+    },
+    {
+      "id": "e72ab59bc049c58ac1f5",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "新增插件市场，将连接器、技能、专家统一整合为「插件」概念，支持在会话「+」号中统一管理插件的安装、开关与授权",
+        "新增快速问答模式，支持在项目与会话中独立切换，快速问答与自主工作模式的模型设置相互隔离不干扰",
+        "新增资料库外观皮肤切换，可在设置中自由切换主题并即时生效"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.12.0",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-11-27T06:50:37.000Z",
+      "firstSeenAt": "2026-11-29T08:21:37+00:00",
+      "updatedAt": "2026-11-29T08:21:37+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "a7ac58cb65f10465392f9bcb24b172e1a1a72625dc99ff2c8903244457650e18",
+      "pending": false
     },
     {
       "id": "0f505150524cc2261df4",
