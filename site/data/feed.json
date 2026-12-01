@@ -1,8 +1,184 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:06:04+00:00",
-  "lastSuccessfulCollectionAt": "2026-11-30T08:06:04+00:00",
+  "generatedAt": "2026-12-01T15:58:31+00:00",
+  "lastSuccessfulCollectionAt": "2026-12-01T15:58:31+00:00",
   "items": [
+    {
+      "id": "54a24a61715c0d77d656",
+      "productId": "qoder",
+      "categories": [
+        "benefits"
+      ],
+      "title": "QBot 限时免费体验",
+      "summary": [
+        "活动时间 ：2026 年 12 月 2 日 10:00 至 2026 年 12 月 17 日 23:59（领取与使用截止时间相同）。",
+        "将 Qoder 更新至最新版本，点击 头像 → 权益中心 → 领取 。",
+        "适用用户 ：Qoder 个人订阅用户、团队版（Teams）及企业版（Enterprise）订阅用户。"
+      ],
+      "url": "https://docs.qoder.com/zh/events/qbot",
+      "sourceId": "qoder-events",
+      "region": "international",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": {
+        "startAt": "2026-12-02T10:00:00+08:00",
+        "endAt": "2026-12-17T23:59:00+08:00",
+        "deadlineText": "活动时间 ：2026 年 12 月 2 日 10:00 至 2026 年 12 月 17 日 23:59（领取与使用截止时间相同）。",
+        "ongoing": false,
+        "eligibility": "适用用户 ：Qoder 个人订阅用户、团队版（Teams）及企业版（Enterprise）订阅用户。",
+        "howToClaim": "查看官方原文",
+        "limited": false,
+        "startPrecision": "minute",
+        "endPrecision": "minute",
+        "timezone": "Asia/Singapore"
+      },
+      "contentHash": "ab8e30ae6ba2f23a35ecc3851155798d8eee3b0028da52d730620953184c8dda"
+    },
+    {
+      "id": "866db34fff0772edf9ec",
+      "productId": "qoder",
+      "categories": [
+        "benefits"
+      ],
+      "title": "Step 5 限时 6 折",
+      "summary": [
+        "活动时间 ：2026 年 12 月 1 日 00:00 起。6 折优惠结束时间待定，将通过官方渠道提前通知。",
+        "生效方式 ：自动生效，无需领取，无需报名。",
+        "适用用户 ：Qoder 国际版全部用户，包括个人版（体验版、Pro 试用期、Lite、Pro、Pro+ 和 Ultra 用户）、团队版（Teams）和企业版（Enterprise）用户。"
+      ],
+      "url": "https://docs.qoder.com/zh/events/step-5-discount",
+      "sourceId": "qoder-events",
+      "region": "international",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": {
+        "startAt": null,
+        "endAt": "2026-12-01T00:00:00+08:00",
+        "deadlineText": "活动时间 ：2026 年 12 月 1 日 00:00 起。6 折优惠结束时间待定，将通过官方渠道提前通知。",
+        "ongoing": false,
+        "eligibility": "适用用户 ：Qoder 国际版全部用户，包括个人版（体验版、Pro 试用期、Lite、Pro、Pro+ 和 Ultra 用户）、团队版（Teams）和企业版（Enterprise）用户。",
+        "howToClaim": "生效方式 ：自动生效，无需领取，无需报名。",
+        "limited": false,
+        "startPrecision": null,
+        "endPrecision": "minute",
+        "timezone": "Asia/Singapore"
+      },
+      "contentHash": "1831ec2de0e86eecce9ff64a31adb799f6e7712ed0706255e66bdfc4c2dd09cc"
+    },
+    {
+      "id": "08ed2bf9fd292ea0e9bf",
+      "productId": "qoder",
+      "categories": [
+        "benefits"
+      ],
+      "title": "【限时特价】：Lite月付首购 4.9 美金，Pro月付首购9.9美金，Pro+月付首购 Credits 翻倍",
+      "summary": [
+        "Pro+ 首次月付订阅 ：首月加赠等额 Credits—在原有的 6000 Credits 外，加赠 6000 Credits。",
+        "支付成功后，可前往 Settings > Usage 查看 Credits 详情和到期时间。符合 Pro+ 首购加赠条件的用户，加赠 Credits 通常在几分钟内自动到账。",
+        "活动时间 ：自 2026 年 12 月 1 日 10:00（UTC+8）开始，结束时间将提前在本页公告。是否发放加赠，以订单支付成功时间是否在活动期间内为准，活动期间外支付的订单不参与。2026 年 12 月 1 日 10:00（UTC+8）前支付成功的订单，适用此前的活动规则。"
+      ],
+      "url": "https://docs.qoder.com/zh/events/december-first-purchase",
+      "sourceId": "qoder-events",
+      "region": "international",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": {
+        "startAt": "2026-12-01T10:00:00+08:00",
+        "endAt": "2026-12-01T10:00:00+08:00",
+        "deadlineText": "活动时间 ：自 2026 年 12 月 1 日 10:00（UTC+8）开始，结束时间将提前在本页公告。是否发放加赠，以订单支付成功时间是否在活动期间内为准，活动期间外支付的订单不参与。2026 年 12 月 1 日 10:00（UTC+8）前支付成功的订单，适用此前的活动规则。",
+        "ongoing": false,
+        "eligibility": "适用范围 ：本活动仅适用于个人版 Lite、Pro、Pro+ 的首次月付订阅。Lite、Pro 享首月价格优惠，不额外加赠 Credits；Pro+ 享首月等额 Credits 加赠，加赠 Credits 的可用模型与当前订阅方案一致。Ultra、团队版、企业标准版、企业专属版及其他非个人方案，以及会员卡的购买及兑换，均不在本活动范围内。",
+        "howToClaim": "查看官方原文",
+        "limited": false,
+        "startPrecision": "minute",
+        "endPrecision": "minute",
+        "timezone": "UTC+08:00"
+      },
+      "contentHash": "f969cdab37c7a43c7e7a88c35b41bd3e92513292660d4ff76658cefd902d17d3"
+    },
+    {
+      "id": "3a2551d32f533d3a287b",
+      "productId": "qoder",
+      "categories": [
+        "benefits"
+      ],
+      "title": "续费活动再升级，最高加赠 3000 Credits",
+      "summary": [
+        "续费 ：活动期内月付续费Lite、Pro、Pro+、Ultra分别加赠 500、1000、2000、3000 Credits；",
+        "升级 ：活动期内月付升级至Pro、Pro+、Ultra分别加赠 1000、2000、3000 Credits。",
+        "生效方式 ：支付成功后自动发放，无需领取"
+      ],
+      "url": "https://docs.qoder.com/zh/events/december-renewal",
+      "sourceId": "qoder-events",
+      "region": "international",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": {
+        "startAt": "2026-12-01T10:00:00+08:00",
+        "endAt": "2026-12-01T10:00:00+08:00",
+        "deadlineText": "活动时间 ：自 2026 年 12 月 1 日 10:00（北京时间，UTC+8）开始，结束时间将提前在本页公告。加赠是否发放，以订单支付成功时间是否落在活动期内为准。活动期外支付的订单不参与。",
+        "ongoing": false,
+        "eligibility": "适用范围 ：Credits 加赠仅适用于个人版的Lite、Pro、Pro+、Ultra。活动期内续费、升级或过期后重新开通（不包含首次订阅），Lite、Pro、Pro+、Ultra分别加赠 500、1000、2000、3000 Credits。加赠 Credits 的可用模型与当前订阅的方案一致。Teams、企业版及其他非个人方案不参与。",
+        "howToClaim": "生效方式 ：支付成功后自动发放，无需领取",
+        "limited": false,
+        "startPrecision": "minute",
+        "endPrecision": "minute",
+        "timezone": "UTC+08:00"
+      },
+      "contentHash": "418c79e21dcd82d077bbf7d7506c4c3caff98f84fdd20f21f940c5b7ea8ea202"
+    },
+    {
+      "id": "79e7fad25ebe45e5b65e",
+      "productId": "qwenwork",
+      "categories": [
+        "updates"
+      ],
+      "title": "千问办公 2.3.4",
+      "summary": [
+        "会话数量较多时，未读提醒同步和侧栏后台刷新更省时省力，减少了不必要的重复读取和反复刷新。",
+        "远程会话列表分页加载更快，翻页时不用一个个会话去查。",
+        "侧栏打开、报错重试的反馈更顺畅。"
+      ],
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026%E5%B9%B411%E6%9C%8830%E6%97%A5",
+      "sourceId": "qwenwork-updates",
+      "region": "cn",
+      "publishedAt": "2026-11-30",
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "8e4e0cdd13ede18eb8dc5dbb9af66cea06723fc6a33d35ce77d5001369b12852"
+    },
+    {
+      "id": "25858e2e438f287973f4",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 5.12.2 版本发布 [灰度中]",
+      "summary": [
+        "修复 Windows 升级后偶发界面持续白屏的问题",
+        "修复长时间使用后内存占用过高并导致界面持续卡顿的问题",
+        "修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效的问题，支持单张图片处理失败后单独重试"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-12-2-%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83-%F0%9F%9A%80-2026-11-30-%E7%81%B0%E5%BA%A6%E4%B8%AD",
+      "sourceId": "workbuddy-updates",
+      "region": "cn",
+      "publishedAt": "2026-11-30",
+      "firstSeenAt": "2026-12-01T15:58:31+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "0fc6688f148989a31a85d2d38f0b0e4005db73747b0c23fd78b248d902fe6522"
+    },
     {
       "id": "29db5d7a16bcf70abec9",
       "productId": "workbuddy",
@@ -177,17 +353,17 @@
       "summary": [
         "新增「发现」入口插件引导气泡，「+」菜单以更新标识提示插件能力",
         "优化命令执行授权，选择「单次允许」后不再重复弹出相同确认",
-        "优化 Windows 安装完成页，不再展示开机自启动选项，首次启动仍默认开启"
+        "修复大体积 Markdown 文件预览不渲染并导致主窗口无响应的问题"
       ],
       "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-12-1-%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83-%F0%9F%9A%80-2026-11-27-%E7%81%B0%E5%BA%A6%E4%B8%AD",
       "sourceId": "workbuddy-updates",
       "region": "cn",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-29T07:15:36+00:00",
-      "updatedAt": "2026-11-29T07:15:36+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
       "summaryMethod": "extractive",
       "benefit": null,
-      "contentHash": "8c9bf82fe8d6077c74dd9b053377a808dc50a3f1bbb0a2633a1e696285f5748d"
+      "contentHash": "d1fa9a5d8e202039de7320b8310ccc5568a3a4b193c8b844acc3ea266d0aeea8"
     },
     {
       "id": "5a83aa6db6cbbc1cf81a",
@@ -275,18 +451,18 @@
       "title": "WorkBuddy 5.12.0 版本发布 [灰度中]",
       "summary": [
         "新增插件市场，将连接器、技能、专家统一整合为「插件」概念，支持在会话「+」号中统一管理插件的安装、开关与授权",
-        "新增快速问答模式，支持在项目与会话中独立切换，快速问答与自主工作模式的模型设置相互隔离不干扰",
-        "新增资料库外观皮肤切换，可在设置中自由切换主题并即时生效"
+        "新增资料库外观皮肤切换，可在设置中自由切换主题并即时生效",
+        "新增支持查询冷归档中的云端任务和历史会话"
       ],
       "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-12-0-%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83-%F0%9F%9A%80-2026-11-23-%E7%81%B0%E5%BA%A6%E4%B8%AD",
       "sourceId": "workbuddy-updates",
       "region": "cn",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-28T07:39:18+00:00",
-      "updatedAt": "2026-11-28T07:39:18+00:00",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
       "summaryMethod": "extractive",
       "benefit": null,
-      "contentHash": "28c3d91eb8f63f327d3c6f1847845e019f41d8e2da70d031cfa58c54332eac4d"
+      "contentHash": "223ae09a25b8803cc1f51ba16876fa2fe8ba85d8c2ce340112f4eee444da43f4"
     },
     {
       "id": "9fd201d3ba939a81ffde",
@@ -5342,19 +5518,19 @@
       ],
       "title": "WorkBuddy 5.7.0 版本发布",
       "summary": [
-        "WorkBuddy 5.7.0 版本发布，定时任务页面焕新以集中查看模板、配置与运行记录，新增全局搜索功能可查找资料库内容和聊天记录。",
-        "增强安全性与管理能力，首次打开含开发配置的工作区时增加信任确认，新增桌面任务通知授权引导，并支持插件查看卸载及技能搜索安装。",
-        "优化多项体验与修复缺陷，包括右侧面板直接查看对话产物、Markdown查找替换、启动等待体验优化，以及修复Windows本地模型加载超时、历史会话恢复卡住等问题。"
+        "定时任务页面焕新，集中查看任务模板、配置与运行记录，任务失败时更容易找到原因",
+        "新增全局搜索，可查找资料库内容和聊天记录",
+        "首次打开包含开发配置的工作区时增加信任确认，保护本地文件与运行环境"
       ],
       "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-7-0-%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83-%F0%9F%9A%80-2026-09-28",
       "sourceId": "workbuddy-updates",
       "region": "cn",
       "publishedAt": "2026-09-28",
       "firstSeenAt": "2026-10-07T05:52:01+00:00",
-      "updatedAt": "2026-10-07T05:52:01+00:00",
-      "summaryMethod": "ai",
+      "updatedAt": "2026-12-01T15:58:31+00:00",
+      "summaryMethod": "extractive",
       "benefit": null,
-      "contentHash": "ff629662ea8357dff014f72c049e29e07b9798e9baea0625b2f516e44f4049fb"
+      "contentHash": "50bcc3c9df37196e89db44ee5029bdb912fbee0c9bb24a156d14e9ff9150c238"
     },
     {
       "id": "b074e2a494c6e4518d8d",
@@ -8204,7 +8380,7 @@
       "name": "Qoder 国际版 · 更新日志",
       "kind": "website",
       "url": "https://docs.qoder.com/zh/release-notes/qoder",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": "2026-11-04T06:08:27+00:00",
       "itemCount": 0,
       "status": "error",
@@ -8216,8 +8392,8 @@
       "name": "Qoder 国际版 · 官方活动",
       "kind": "website",
       "url": "https://docs.qoder.com/zh/events/bogo",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 8,
       "status": "ok",
       "message": "本轮检查 8 条，匹配 8 条。"
@@ -8228,11 +8404,11 @@
       "name": "千问办公 · 更新日志",
       "kind": "website",
       "url": "https://docs.qwenwork.cn/release-notes/desktop",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
-      "itemCount": 13,
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
+      "itemCount": 14,
       "status": "ok",
-      "message": "本轮检查 20 条，匹配 13 条。"
+      "message": "本轮检查 20 条，匹配 14 条。"
     },
     {
       "id": "qwenwork-guide",
@@ -8240,8 +8416,8 @@
       "name": "千问办公 · 使用指南",
       "kind": "website",
       "url": "https://qwenwork.cn/docs/getting-started/basic-workflow",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8252,11 +8428,11 @@
       "name": "WorkBuddy · 更新日志",
       "kind": "website",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
-      "itemCount": 24,
-      "status": "ok",
-      "message": "本轮检查 25 条，匹配 24 条。"
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
+      "itemCount": 23,
+      "status": "partial",
+      "message": "本轮检查 25 条，匹配 23 条。部分内容未能整理，之后自动重试。"
     },
     {
       "id": "workbuddy-guide",
@@ -8264,7 +8440,7 @@
       "name": "WorkBuddy · 快速开始",
       "kind": "website",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Quickstart",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": "2026-09-27T05:13:30+00:00",
       "itemCount": 0,
       "status": "partial",
@@ -8276,8 +8452,8 @@
       "name": "豆包工作 · 官方帮助中心",
       "kind": "website",
       "url": "https://www.doubao.com/work/docs/zh-cn/articles/095732655658-about-doubao-work",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8288,8 +8464,8 @@
       "name": "飞书官方 · 豆包工作介绍",
       "kind": "website",
       "url": "https://www.feishu.cn/content/article/7677519271848610746",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8300,8 +8476,8 @@
       "name": "千问办公 · 产品权益",
       "kind": "website",
       "url": "https://qwenwork.cn/docs/benefits",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8312,8 +8488,8 @@
       "name": "千问办公 · 个人版权益",
       "kind": "website",
       "url": "https://qwenwork.cn/docs/benefits/personal",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8324,8 +8500,8 @@
       "name": "千问办公 · 上线福利活动",
       "kind": "website",
       "url": "https://qwenwork.cn/docs/activity/qwen3.8-max-update",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 1,
       "status": "ok",
       "message": "本轮检查 1 条，匹配 1 条。"
@@ -8336,8 +8512,8 @@
       "name": "Codex · GitHub 发布记录",
       "kind": "website",
       "url": "https://github.com/openai/codex/releases",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 0,
       "status": "partial",
       "message": "本轮检查 10 条，匹配 0 条。部分内容未能整理，之后自动重试。"
@@ -8348,8 +8524,8 @@
       "name": "Claude · 官方新闻",
       "kind": "website",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
-      "lastSuccessAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
+      "lastSuccessAt": "2026-12-01T15:58:31+00:00",
       "itemCount": 10,
       "status": "partial",
       "message": "本轮检查 15 条，匹配 10 条。部分内容未能整理，之后自动重试。"
@@ -8360,7 +8536,7 @@
       "name": "Qoder · 小红书",
       "kind": "xiaohongshu",
       "url": "https://xhslink.com/m/210eULoS2jT",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8372,7 +8548,7 @@
       "name": "腾讯WorkBuddy · 小红书",
       "kind": "xiaohongshu",
       "url": "https://www.xiaohongshu.com/user/profile/69b82bc0000000003202c526",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8384,7 +8560,7 @@
       "name": "豆包工作 · 小红书",
       "kind": "xiaohongshu",
       "url": "https://www.xiaohongshu.com/user/profile/6805d023000000000a03fa77",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8396,7 +8572,7 @@
       "name": "千问办公 · 小红书",
       "kind": "xiaohongshu",
       "url": "https://www.xiaohongshu.com/user/profile/611dc5fd0000000001006906",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8408,7 +8584,7 @@
       "name": "Qoder · 微信公众号",
       "kind": "wechat",
       "url": "https://qoder.com.cn/",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "unconfigured",
@@ -8420,7 +8596,7 @@
       "name": "WorkBuddy · 微信公众号",
       "kind": "wechat",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Contact",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "unconfigured",
@@ -8432,7 +8608,7 @@
       "name": "千问办公 · 微信公众号",
       "kind": "wechat",
       "url": null,
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "unconfigured",
@@ -8444,7 +8620,7 @@
       "name": "豆包工作 · 微信公众号",
       "kind": "wechat",
       "url": null,
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "unconfigured",
@@ -8456,7 +8632,7 @@
       "name": "WorkBuddy · X",
       "kind": "x",
       "url": "https://x.com/WorkBuddy_AI",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8468,7 +8644,7 @@
       "name": "OpenAI · X",
       "kind": "x",
       "url": "https://x.com/OpenAI",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8480,7 +8656,7 @@
       "name": "Claude · X",
       "kind": "x",
       "url": "https://x.com/claudeai",
-      "checkedAt": "2026-11-30T08:06:04+00:00",
+      "checkedAt": "2026-12-01T15:58:31+00:00",
       "lastSuccessAt": null,
       "itemCount": 0,
       "status": "restricted",
@@ -8488,12 +8664,12 @@
     }
   ],
   "run": {
-    "newCount": 0,
-    "updatedCount": 0,
+    "newCount": 6,
+    "updatedCount": 3,
     "budget": {
       "limitCny": 30.0,
       "guardCny": 25.0,
-      "spentCny": 0.276491,
+      "spentCny": 0.024909,
       "mode": "ai"
     }
   }
