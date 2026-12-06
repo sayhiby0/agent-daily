@@ -59,6 +59,29 @@
       "contentHash": "759fb3860c0363b961b48cf30fcaa1f956bdf275f808b9ca60f1087d2d4e634a"
     },
     {
+      "id": "347285bd9e48ea68ef3a",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」、需多次重试才能打开的问题",
+        "修复 macOS 更新重启后仍停留在旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题",
+        "修复将数据目录迁移到其他磁盘或 iCloud 后，资料库提示网络异常、无法正常打开的问题"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.12.3",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-04T08:34:04.000Z",
+      "firstSeenAt": "2026-12-06T08:35:46+00:00",
+      "updatedAt": "2026-12-06T08:35:46+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "994c01ffd1b539c6f0fdf490c157a4c55b0f25795822e6d2e9fb67ae6f0d9772",
+      "pending": false
+    },
+    {
       "id": "ac31eaa9613b316f1823",
       "productId": "qwenwork",
       "categories": [
@@ -349,6 +372,29 @@
         "timezone": "UTC+08:00"
       },
       "contentHash": "418c79e21dcd82d077bbf7d7506c4c3caff98f84fdd20f21f940c5b7ea8ea202"
+    },
+    {
+      "id": "f5c61d57c4d5182ce4a0",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "修复 Windows 升级后偶发界面持续白屏的问题",
+        "修复长时间使用后内存占用过高并导致界面持续卡顿的问题",
+        "修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效的问题，支持单张图片处理失败后单独重试"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.12.2",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-01T14:32:31.000Z",
+      "firstSeenAt": "2026-12-06T08:35:46+00:00",
+      "updatedAt": "2026-12-06T08:35:46+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "32d76b5f8f75354dd73ff1a3d87bf04507fa644557a1ae4483a5ca81a71f8f0b",
+      "pending": false
     },
     {
       "id": "ba622ae9a4b2a1d8b6ac",
