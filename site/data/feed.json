@@ -4,6 +4,29 @@
   "lastSuccessfulCollectionAt": "2026-12-13T13:17:09+00:00",
   "items": [
     {
+      "id": "49462a7b6074a7ce7be2",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "修复专家团任务终止后子成员详情页仍在计时的问题",
+        "修复关闭锁屏运行后定时任务仍在锁屏状态下执行的问题",
+        "修复升级后部分会话无法打开的问题"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.1",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-11T02:16:28.000Z",
+      "firstSeenAt": "2026-12-13T14:12:12+00:00",
+      "updatedAt": "2026-12-13T14:12:12+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "58e06a1bb633ceef2c655fd58aa0164ce07684a474cf01bcad7f93679fdb1cb1",
+      "pending": false
+    },
+    {
       "id": "7fc560bb9c733772bc51",
       "productId": "qwenwork",
       "categories": [
@@ -46,6 +69,29 @@
       "summaryMethod": "extractive",
       "benefit": null,
       "contentHash": "b0bbb7baea8c73f9f88d1254ec7ddd3575446bfd332acda9281b21635a2d0e17"
+    },
+    {
+      "id": "9baa1ceef2b6145b6c4f",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "新增自定义菜单打开方式配置，支持内嵌页面或跳转浏览器打开，自建应用在浏览器打开时免授权",
+        "新增临时对话，继承主对话上下文且可共享工作文件，适合名词解释、方案对照等不中断主对话的场景",
+        "新增连接器推荐与安装引导，对话中可直接唤起使用"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-09T07:56:24.000Z",
+      "firstSeenAt": "2026-12-13T14:12:12+00:00",
+      "updatedAt": "2026-12-13T14:12:12+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "b395b15e47cfab6a52df749fc0ad3c6ea770d12d0ba9443a17d495be624ed4ad",
+      "pending": false
     },
     {
       "id": "14d46a3b1841d1105381",

@@ -1694,8 +1694,68 @@
       "brand": "Claude",
       "seenAt": "2026-12-06T08:35:46+00:00",
       "status": "rejected"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "published"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0-English": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.1": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "published"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.1-English": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/working-papers/2026-01": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/working-papers/2026-02": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/working-papers/2026-03": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/working-papers/2026-04": {
+      "brand": "Claude",
+      "seenAt": "2026-12-13T14:12:12+00:00",
+      "status": "rejected"
     }
   },
   "baselineAt": "2026-09-19T19:55:07+00:00",
-  "lastRunAt": "2026-12-06T08:35:46+00:00"
+  "lastRunAt": "2026-12-13T14:12:12+00:00"
 }
