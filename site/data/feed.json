@@ -4,6 +4,29 @@
   "lastSuccessfulCollectionAt": "2026-12-20T04:51:09+00:00",
   "items": [
     {
+      "id": "8e3fd6488ecf0d2b5d13",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿",
+        "优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条",
+        "修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.2",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-18T06:23:52.000Z",
+      "firstSeenAt": "2026-12-20T05:55:57+00:00",
+      "updatedAt": "2026-12-20T05:55:57+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "6fe902f083235282f9ccd29fcefffd8676a5ebdd5beb25f34246bf732218e5e6",
+      "pending": false
+    },
+    {
       "id": "e31662d8677c13be2706",
       "productId": "qwenwork",
       "categories": [

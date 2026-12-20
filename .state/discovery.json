@@ -1754,8 +1754,38 @@
       "brand": "Claude",
       "seenAt": "2026-12-13T14:12:12+00:00",
       "status": "rejected"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.2": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "published"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.2-English": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+      "brand": "Claude",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/economic-index-december-2026-report": {
+      "brand": "Claude",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "brand": "Claude",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/working-papers/2026-05": {
+      "brand": "Claude",
+      "seenAt": "2026-12-20T05:55:57+00:00",
+      "status": "rejected"
     }
   },
   "baselineAt": "2026-09-19T19:55:07+00:00",
-  "lastRunAt": "2026-12-13T14:12:12+00:00"
+  "lastRunAt": "2026-12-20T05:55:57+00:00"
 }
