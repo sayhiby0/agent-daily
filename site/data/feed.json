@@ -4,6 +4,29 @@
   "lastSuccessfulCollectionAt": "2026-12-27T05:35:03+00:00",
   "items": [
     {
+      "id": "b27cb7654c4c0227303a",
+      "productId": "workbuddy",
+      "categories": [
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "优化定时任务列表加载，减少卡顿等待",
+        "优化项目与频道合并后的项目列表刷新，避免反复刷新导致的卡顿",
+        "修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条的问题"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.1",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-25T06:38:37.000Z",
+      "firstSeenAt": "2026-12-27T06:53:53+00:00",
+      "updatedAt": "2026-12-27T06:53:53+00:00",
+      "summaryMethod": "extractive",
+      "benefit": null,
+      "contentHash": "c344154df3de59ea2040c83ebf1ccf9d89e08dd3218455b6117221fe3eeee1e1",
+      "pending": false
+    },
+    {
       "id": "e092a82f2da525560b6b",
       "productId": "qwenwork",
       "categories": [
@@ -67,6 +90,41 @@
       "summaryMethod": "extractive",
       "benefit": null,
       "contentHash": "a0c74a39acaf9b002528fd79b98a79ea2945d1c456de01698d6781b4164e87fe"
+    },
+    {
+      "id": "81dcc3e3c7cc27020864",
+      "productId": "workbuddy",
+      "categories": [
+        "benefits",
+        "updates"
+      ],
+      "title": "WorkBuddy 更新日志",
+      "summary": [
+        "新增资料库思维导图与流程图支持，可直接新建、预览并编辑",
+        "新增任务产物自动同步与文件索引能力，云端任务产物默认存入关联的资料库文件夹，并可在任务文件页查看输入与产物文件索引",
+        "新增个人项目添加与管理专家能力，支持将已有专家迁移至个人项目"
+      ],
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.0",
+      "sourceId": "discover-workbuddy",
+      "region": "cn",
+      "publishedAt": "2026-12-23T03:12:33.000Z",
+      "firstSeenAt": "2026-12-27T06:53:53+00:00",
+      "updatedAt": "2026-12-27T06:53:53+00:00",
+      "summaryMethod": "extractive",
+      "benefit": {
+        "startAt": null,
+        "endAt": null,
+        "deadlineText": "原文未说明",
+        "ongoing": false,
+        "eligibility": "原文未说明",
+        "howToClaim": "查看官方原文",
+        "limited": false,
+        "startPrecision": null,
+        "endPrecision": null,
+        "timezone": null
+      },
+      "contentHash": "09c3dd6215094c5860b2ba1335568dc0568f36405f694490a4e91c5b27a0113b",
+      "pending": false
     },
     {
       "id": "763bef4f5120a79bbc37",

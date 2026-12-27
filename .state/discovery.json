@@ -1784,8 +1784,53 @@
       "brand": "Claude",
       "seenAt": "2026-12-20T05:55:57+00:00",
       "status": "rejected"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.0": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "published"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.0-English": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.1": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "published"
+    },
+    "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.1-English": {
+      "brand": "WorkBuddy",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/ai-changing-ai-research": {
+      "brand": "Claude",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "brand": "Claude",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/oss-scanner-dec-2026": {
+      "brand": "Claude",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/tools-for-a-golden-library": {
+      "brand": "Claude",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
+    },
+    "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+      "brand": "Claude",
+      "seenAt": "2026-12-27T06:53:53+00:00",
+      "status": "rejected"
     }
   },
   "baselineAt": "2026-09-19T19:55:07+00:00",
-  "lastRunAt": "2026-12-20T05:55:57+00:00"
+  "lastRunAt": "2026-12-27T06:53:53+00:00"
 }
